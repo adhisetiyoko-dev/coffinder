@@ -1,0 +1,6 @@
+{
+  "name": "Coffinder",
+  "description": "Aplikasi catatan ngopi mobile-first untuk menemukan kafe terdekat, mencatat kunjungan, memantau statistik, dan membagikan Kartu Ngopi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
